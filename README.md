@@ -1,16 +1,50 @@
-## Hi there 👋
+# Hi 👋 I'm Feryel Lamouchi
 
-<!--
-**Feryellamouchi19/Feryellamouchi19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Engineering Student at **ESPRIT**
+📊 Bachelor's Degree in **Big Data & Data Analytics**
+🤖 Interested in **Machine Learning** and **Data Analysis**
+📍 Tunisia
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+* 📊 Passionate about **data analysis and extracting insights from data**
+* 🤖 Interested in **Machine Learning and Artificial Intelligence**
+* 📚 Currently improving my skills in **Data Science and AI**
+* 💡 I enjoy working on **data-driven projects**
+
+---
+
+## 🛠️ Skills & Technologies
+
+**Programming Languages**
+
+* Python
+* SQL
+* Java
+
+**Data & Machine Learning**
+
+* Pandas
+* NumPy
+* Scikit-learn
+* Data Visualization
+
+**Tools**
+
+* Git & GitHub
+* Jupyter Notebook
+* VS Code
+
+---
+
+## 📊 GitHub Stats
+
+![Feryel's GitHub stats](https://github-readme-stats.vercel.app/api?username=feryellamouchi19\&show_icons=true\&theme=tokyonight)
+
+---
+
+## 📫 Connect with Me
+
+* Email: feryellamouchi@gmail.com
